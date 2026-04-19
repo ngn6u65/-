@@ -129,6 +129,16 @@ body {
     text-shadow: 0 0 20px rgba(212, 168, 67, 0.4);
 }
 
+.logo-credit {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 400;
+    border-right: 1px solid var(--border);
+    padding-right: 10px;
+    margin-right: 4px;
+    white-space: nowrap;
+}
+
 .nav-links {
     display: flex;
     list-style: none;
