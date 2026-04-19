@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نور الإسلام | صدقة جارية</title>
+    <meta name="description" content="موقع إسلامي شامل - القرآن الكريم، الأذكار، الأحاديث النبوية، مسبحة إلكترونية، أسماء الله الحسنى - صدقة جارية">
+    <meta name="keywords" content="إسلام، قرآن، أذكار، أحاديث، مسبحة، أسماء الله الحسنى، صدقة جارية">
+    <meta property="og:title" content="نور الإسلام | صدقة جارية">
+    <meta property="og:description" content="موقع إسلامي شامل - القرآن الكريم، الأذكار، الأحاديث النبوية، أسماء الله الحسنى">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Decorative Islamic Pattern Overlay -->
+    <div class="islamic-pattern-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">☪</span>
+                <span class="logo-text">نور الإسلام</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-section="home"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#quran" class="nav-link" data-section="quran"><i class="fas fa-book-quran"></i> القرآن</a></li>
+                <li><a href="#azkar" class="nav-link" data-section="azkar"><i class="fas fa-hands-praying"></i> الأذكار</a></li>
+                <li><a href="#hadith" class="nav-link" data-section="hadith"><i class="fas fa-scroll"></i> الأحاديث</a></li>
+                <li><a href="#tasbeeh" class="nav-link" data-section="tasbeeh"><i class="fas fa-circle-dot"></i> المسبحة</a></li>
+                <li><a href="#names" class="nav-link" data-section="names"><i class="fas fa-star-and-crescent"></i> أسماء الله</a></li>
+                <li><a href="#dua" class="nav-link" data-section="dua"><i class="fas fa-hand-holding-heart"></i> الأدعية</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="section hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+            <h1 class="hero-title">نور الإسلام</h1>
+            <p class="hero-subtitle">صدقة جارية - ينتفع بها كل مسلم</p>
+            <div class="hero-verse">
+                <p class="verse-text">﴿ إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَهُمْ جَنَّاتٌ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ ذَٰلِكَ الْفَوْزُ الْكَبِيرُ ﴾</p>
+                <p class="verse-ref">سورة البروج - آية ١١</p>
+            </div>
+            <div class="hero-features">
+                <a href="#quran" class="hero-feature-card">
+                    <i class="fas fa-book-quran"></i>
+                    <span>القرآن الكريم</span>
+                </a>
+                <a href="#azkar" class="hero-feature-card">
+                    <i class="fas fa-hands-praying"></i>
+                    <span>الأذكار</span>
+                </a>
+                <a href="#hadith" class="hero-feature-card">
+                    <i class="fas fa-scroll"></i>
+                    <span>الأحاديث</span>
+                </a>
+                <a href="#tasbeeh" class="hero-feature-card">
+                    <i class="fas fa-circle-dot"></i>
+                    <span>المسبحة</span>
+                </a>
+                <a href="#names" class="hero-feature-card">
+                    <i class="fas fa-star-and-crescent"></i>
+                    <span>أسماء الله</span>
+                </a>
+                <a href="#dua" class="hero-feature-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <span>الأدعية</span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Quran Section -->
+    <section id="quran" class="section quran-section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-icon"><i class="fas fa-book-quran"></i></div>
+                <h2>القرآن الكريم</h2>
+                <p class="section-desc">اقرأ واستمع إلى كلام الله عز وجل</p>
+            </div>
+            <div class="quran-search-bar">
+                <input type="text" id="surahSearch" placeholder="ابحث عن سورة..." class="search-input">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+            <div class="quran-grid" id="surahGrid">
+                <!-- Surahs will be loaded via JS -->
+            </div>
+            <!-- Surah Reader Modal -->
+            <div class="modal" id="surahModal">
+                <div class="modal-content surah-reader">
+                    <div class="modal-header">
+                        <h3 id="surahTitle"></h3>
+                        <button class="modal-close" id="closeSurah"><i class="fas fa-times"></i></button>
+                    </div>
+                    <div class="surah-info" id="surahInfo"></div>
+                    <div class="surah-controls">
+                        <button class="btn-audio" id="playAudio"><i class="fas fa-play"></i> استمع</button>
+                        <select id="reciterSelect" class="reciter-select">
+                            <option value="ar.alafasy">مشاري العفاسي</option>
+                            <option value="ar.abdulbasitmurattal">عبد الباسط عبد الصمد</option>
+                            <option value="ar.husary">محمود خليل الحصري</option>
+                            <option value="ar.minshawi">محمد صديق المنشاوي</option>
+                        </select>
+                    </div>
+                    <div class="audio-player-container" id="audioPlayerContainer" style="display:none;">
+                        <audio id="surahAudio" controls></audio>
+                    </div>
+                    <div class="surah-text" id="surahText">
+                        <div class="loading-spinner"><i class="fas fa-spinner fa-spin"></i> جارِ التحميل...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Azkar Section -->
+    <section id="azkar" class="section azkar-section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-icon"><i class="fas fa-hands-praying"></i></div>
+                <h2>الأذكار</h2>
+                <p class="section-desc">حصّن نفسك بذكر الله</p>
+            </div>
+            <div class="azkar-tabs">
+                <button class="azkar-tab active" data-category="morning">أذكار الصباح ☀️</button>
+                <button class="azkar-tab" data-category="evening">أذكار المساء 🌙</button>
+                <button class="azkar-tab" data-category="sleep">أذكار النوم 🌜</button>
+                <button class="azkar-tab" data-category="prayer">أذكار بعد الصلاة 🕌</button>
+                <button class="azkar-tab" data-category="general">أذكار متنوعة 📿</button>
+            </div>
+            <div class="azkar-list" id="azkarList">
+                <!-- Azkar loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Hadith Section -->
+    <section id="hadith" class="section hadith-section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-icon"><i class="fas fa-scroll"></i></div>
+                <h2>الأحاديث النبوية</h2>
+                <p class="section-desc">من أقوال النبي صلى الله عليه وسلم</p>
+            </div>
+            <div class="hadith-container" id="hadithContainer">
+                <!-- Hadiths loaded via JS -->
+            </div>
+            <button class="btn-load-more" id="loadMoreHadith"><i class="fas fa-plus"></i> المزيد من الأحاديث</button>
+        </div>
+    </section>
+
+    <!-- Tasbeeh Section -->
+    <section id="tasbeeh" class="section tasbeeh-section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-icon"><i class="fas fa-circle-dot"></i></div>
+                <h2>المسبحة الإلكترونية</h2>
+                <p class="section-desc">سبّح واذكر الله في كل وقت</p>
+            </div>
+            <div class="tasbeeh-app">
+                <div class="tasbeeh-display">
+                    <div class="tasbeeh-count" id="tasbeehCount">0</div>
+                    <div class="tasbeeh-target" id="tasbeehTarget">الهدف: 33</div>
+                    <div class="tasbeeh-progress-ring">
+                        <svg viewBox="0 0 200 200">
+                            <circle class="progress-bg" cx="100" cy="100" r="90"></circle>
+                            <circle class="progress-fill" id="progressCircle" cx="100" cy="100" r="90"></circle>
+                        </svg>
+                    </div>
+                </div>
+                <div class="tasbeeh-dhikr-selector">
+                    <button class="dhikr-btn active" data-dhikr="سبحان الله" data-target="33">سبحان الله</button>
+                    <button class="dhikr-btn" data-dhikr="الحمد لله" data-target="33">الحمد لله</button>
+                    <button class="dhikr-btn" data-dhikr="الله أكبر" data-target="34">الله أكبر</button>
+                    <button class="dhikr-btn" data-dhikr="لا إله إلا الله" data-target="100">لا إله إلا الله</button>
+                    <button class="dhikr-btn" data-dhikr="أستغفر الله" data-target="100">أستغفر الله</button>
+                    <button class="dhikr-btn" data-dhikr="لا حول ولا قوة إلا بالله" data-target="100">لا حول ولا قوة إلا بالله</button>
+                </div>
+                <div class="tasbeeh-current-dhikr" id="currentDhikr">سبحان الله</div>
+                <button class="tasbeeh-btn" id="tasbeehBtn">
+                    <span class="tasbeeh-btn-text">اضغط للتسبيح</span>
+                    <div class="ripple-container"></div>
+                </button>
+                <div class="tasbeeh-controls">
+                    <button class="tasbeeh-control-btn" id="resetTasbeeh"><i class="fas fa-redo"></i> إعادة</button>
+                    <div class="tasbeeh-total">المجموع: <span id="totalCount">0</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 99 Names Section -->
+    <section id="names" class="section names-section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-icon"><i class="fas fa-star-and-crescent"></i></div>
+                <h2>أسماء الله الحسنى</h2>
+                <p class="section-desc">﴿ وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ﴾</p>
+            </div>
+            <div class="names-grid" id="namesGrid">
+                <!-- Names loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Dua Section -->
+    <section id="dua" class="section dua-section">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                <h2>الأدعية المأثورة</h2>
+                <p class="section-desc">ادعُ الله بما شئت فإنه قريب مجيب</p>
+            </div>
+            <div class="dua-categories">
+                <button class="dua-cat-btn active" data-cat="all">الكل</button>
+                <button class="dua-cat-btn" data-cat="daily">أدعية يومية</button>
+                <button class="dua-cat-btn" data-cat="protection">أدعية الحماية</button>
+                <button class="dua-cat-btn" data-cat="forgiveness">أدعية الاستغفار</button>
+                <button class="dua-cat-btn" data-cat="quran">أدعية قرآنية</button>
+            </div>
+            <div class="dua-list" id="duaList">
+                <!-- Duas loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Share Section -->
+    <section class="share-section">
+        <div class="section-container">
+            <div class="share-content">
+                <h2>شارك الأجر</h2>
+                <p>الدال على الخير كفاعله - شارك الموقع مع أهلك وأصدقائك</p>
+                <div class="share-buttons">
+                    <a href="#" class="share-btn whatsapp" id="shareWhatsapp"><i class="fab fa-whatsapp"></i> واتساب</a>
+                    <a href="#" class="share-btn telegram" id="shareTelegram"><i class="fab fa-telegram"></i> تيليجرام</a>
+                    <a href="#" class="share-btn twitter" id="shareTwitter"><i class="fab fa-x-twitter"></i> تويتر</a>
+                    <button class="share-btn copy" id="shareCopy"><i class="fas fa-copy"></i> نسخ الرابط</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">☪</span>
+                <span>نور الإسلام</span>
+            </div>
+            <p class="footer-text">صدقة جارية - نسأل الله أن يتقبلها ويجعلها في ميزان حسناتنا</p>
+            <p class="footer-hadith">قال رسول الله ﷺ: «إذا مات ابن آدم انقطع عمله إلا من ثلاث: صدقة جارية، أو علم ينتفع به، أو ولد صالح يدعو له»</p>
+            <div class="footer-dev">تطوير <strong>وليد جمعة</strong></div>
+            <p class="footer-copy">جميع الحقوق لله - انشر واكسب الأجر</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
