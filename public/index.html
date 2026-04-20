@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlashChat - مراسلة فورية</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Auth Screen -->
+  <div id="auth-screen" class="screen active">
+    <div class="auth-container">
+      <div class="auth-header">
+        <div class="logo">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <h1>FlashChat</h1>
+        <p>مراسلة فورية سريعة وآمنة</p>
+      </div>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="login">تسجيل الدخول</button>
+        <button class="auth-tab" data-tab="register">حساب جديد</button>
+      </div>
+
+      <form id="login-form" class="auth-form active">
+        <div class="input-group">
+          <i class="fas fa-user"></i>
+          <input type="text" id="login-username" placeholder="اسم المستخدم" autocomplete="username" required>
+        </div>
+        <div class="input-group">
+          <i class="fas fa-lock"></i>
+          <input type="password" id="login-password" placeholder="كلمة المرور" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn-primary">
+          <span>دخول</span>
+          <i class="fas fa-arrow-left"></i>
+        </button>
+        <div id="login-error" class="error-msg"></div>
+      </form>
+
+      <form id="register-form" class="auth-form">
+        <div class="input-group">
+          <i class="fas fa-user"></i>
+          <input type="text" id="reg-username" placeholder="اسم المستخدم (بالإنجليزية)" autocomplete="username" required>
+        </div>
+        <div class="input-group">
+          <i class="fas fa-id-card"></i>
+          <input type="text" id="reg-displayname" placeholder="الاسم الظاهر" required>
+        </div>
+        <div class="input-group">
+          <i class="fas fa-lock"></i>
+          <input type="password" id="reg-password" placeholder="كلمة المرور (6 أحرف على الأقل)" autocomplete="new-password" required>
+        </div>
+        <button type="submit" class="btn-primary">
+          <span>إنشاء حساب</span>
+          <i class="fas fa-user-plus"></i>
+        </button>
+        <div id="register-error" class="error-msg"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Chat Screen -->
+  <div id="chat-screen" class="screen">
+    <!-- Sidebar -->
+    <div id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="user-info">
+          <div class="avatar" id="my-avatar"></div>
+          <span id="my-name"></span>
+        </div>
+        <div class="sidebar-actions">
+          <button id="btn-new-group" class="icon-btn" title="مجموعة جديدة">
+            <i class="fas fa-users"></i>
+          </button>
+          <button id="btn-logout" class="icon-btn" title="تسجيل الخروج">
+            <i class="fas fa-sign-out-alt"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" id="search-input" placeholder="بحث عن محادثة أو مستخدم...">
+      </div>
+
+      <div id="search-results" class="search-results hidden"></div>
+      <div id="conversations-list" class="conversations-list"></div>
+    </div>
+
+    <!-- Chat Area -->
+    <div id="chat-area" class="chat-area">
+      <div id="chat-placeholder" class="chat-placeholder">
+        <i class="fas fa-comments"></i>
+        <h2>مرحباً بك في FlashChat</h2>
+        <p>اختر محادثة أو ابحث عن مستخدم لبدء المراسلة</p>
+      </div>
+
+      <div id="chat-view" class="chat-view hidden">
+        <div class="chat-header">
+          <button id="btn-back" class="icon-btn back-btn">
+            <i class="fas fa-arrow-right"></i>
+          </button>
+          <div class="chat-header-info">
+            <div class="avatar" id="chat-avatar"></div>
+            <div>
+              <h3 id="chat-name"></h3>
+              <span id="chat-status" class="status-text"></span>
+            </div>
+          </div>
+        </div>
+
+        <div id="messages-container" class="messages-container"></div>
+
+        <div id="typing-indicator" class="typing-indicator hidden">
+          <span id="typing-text"></span>
+          <div class="typing-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="message-input-area">
+          <button id="btn-emoji" class="icon-btn" title="إيموجي">
+            <i class="fas fa-smile"></i>
+          </button>
+          <textarea id="message-input" placeholder="اكتب رسالتك..." rows="1"></textarea>
+          <button id="btn-send" class="icon-btn send-btn" title="إرسال">
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- New Group Modal -->
+    <div id="group-modal" class="modal hidden">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3>مجموعة جديدة</h3>
+          <button class="icon-btn modal-close" id="close-group-modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="input-group">
+          <i class="fas fa-users"></i>
+          <input type="text" id="group-name-input" placeholder="اسم المجموعة">
+        </div>
+        <div class="input-group">
+          <i class="fas fa-search"></i>
+          <input type="text" id="group-search-input" placeholder="ابحث عن أعضاء...">
+        </div>
+        <div id="selected-members" class="selected-members"></div>
+        <div id="group-users-list" class="group-users-list"></div>
+        <button id="btn-create-group" class="btn-primary">
+          <span>إنشاء المجموعة</span>
+          <i class="fas fa-plus"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Emoji Picker -->
+    <div id="emoji-picker" class="emoji-picker hidden">
+      <div class="emoji-grid"></div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
