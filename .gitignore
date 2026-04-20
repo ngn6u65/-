@@ -1,0 +1,6 @@
+node_modules/
+messenger.db
+*.db-journal
+*.db-wal
+.env
+*.db-shm
